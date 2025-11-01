@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MicroHTTPD Server</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #555;
+            margin-top: 30px;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 15px 0;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: inline-block;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+
+        button {
+            background: #667eea;
+            color: white;
+            border: 2px solid #667eea;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        button:hover {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .success {
+            color: #28a745;
+            font-weight: bold;
+        }
+
+        .settings {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .settings:hover {
+            transform: rotate(90deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Hello from MicroHTTPD!</h1>
+        <!-- Settings svg image goes here -->
+        <a href="/api/status" class="settings"><img src="resources/settings.svg" alt="Settings" width="40"
+                height="40"></a>
+        <img src="resources/libmicrohttpd.png" alt="microhttpd bull logo" width="420" height="420">
+        <p class="success">Your HTTP server is running successfully.</p>
+        <div class="buttons">
+            <a href="/hello"><button>Say Hello to the Bull!</button></a>
+            <a href="/test"><button>Let the Bull Test You!</button></a>
+        </div>
+    </div>
+</body>
+
+</html>
